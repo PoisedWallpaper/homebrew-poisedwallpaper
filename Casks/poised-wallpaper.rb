@@ -1,6 +1,6 @@
 cask "poised-wallpaper" do
   version "1.0.0"
-  sha256 "17ea7bd04734ea71e9d65c7a3064fa36f7130e0de143aafdfdbe4b1fa39e844c"
+  sha256 "c68b1d99c181c86278e9066ccaf162f4afb46d01822b71860ae3663296de991f"
 
   url "https://github.com/PoisedWallpaper/app/releases/download/v#{version}/PoisedWallpaper-#{version}.dmg"
   name "PoisedWallpaper"
